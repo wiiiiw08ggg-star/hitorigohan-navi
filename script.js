@@ -1599,6 +1599,18 @@ stepsButton.addEventListener("click", () => {
     heading.textContent = recipe.name;
     content.appendChild(heading);
 
+    const ingredientsTitle = document.createElement("h3");
+    ingredientsTitle.textContent = "1人分の材料";
+    content.appendChild(ingredientsTitle);
+
+    const ingredientsList = document.createElement("ul");
+    getOnePersonIngredients(recipe).forEach(ingredientText => {
+        const item = document.createElement("li");
+        item.textContent = ingredientText;
+        ingredientsList.appendChild(item);
+    });
+    content.appendChild(ingredientsList);
+
     const stepsTitle = document.createElement("h3");
     stepsTitle.textContent = "作り方";
     content.appendChild(stepsTitle);
@@ -1629,3 +1641,140 @@ card.appendChild(stepsButton);
   });
 });
 
+
+// 1人分の分量データ
+const onePersonAmounts = {
+  "うどん": "1玉",
+  "きのこ": "50g",
+  "きゅうり": "1/2本",
+  "こしょう": "少々",
+  "ごはん": "茶碗1杯（約180g）",
+  "ごま": "小さじ1",
+  "ごま油": "小さじ1",
+  "しょうが": "小さじ1/2",
+  "しょうゆ": "小さじ1〜大さじ1（味を見て調整）",
+  "じゃがいも": "1個（約150g）",
+  "そうめん": "100g",
+  "そば": "1人前（約100g）",
+  "たまご": "1個",
+  "だし": "大さじ1",
+  "ちくわ": "1本",
+  "なす": "1本",
+  "にんじん": "1/4本",
+  "にんにく": "1/2片",
+  "ねぎ": "5cm程度",
+  "のり": "適量",
+  "ひき肉": "80〜100g",
+  "ほうれん草": "1/3束（約70g）",
+  "みそ": "大さじ1",
+  "みりん": "小さじ1〜大さじ1",
+  "もやし": "1/2袋（約100g）",
+  "わかめ": "乾燥2g",
+  "アボカド": "1/2個",
+  "ウインナー": "2本",
+  "オリーブオイル": "大さじ1",
+  "カレー": "1人分（約180g）",
+  "カレー粉": "小さじ1",
+  "キムチ": "50g",
+  "キャベツ": "1〜2枚（約80g）",
+  "ケチャップ": "大さじ1〜2",
+  "コンソメ": "小さじ1（または固形1/2個）",
+  "コーン": "大さじ3",
+  "チーズ": "20g",
+  "ツナ": "1/2缶",
+  "トマト": "1/2個（またはカットトマト100g）",
+  "ニラ": "1/4束",
+  "バター": "10g",
+  "パスタ": "100g",
+  "パン粉": "大さじ2",
+  "ピーマン": "1個",
+  "ブロッコリー": "80g",
+  "ベーコン": "1枚",
+  "ポン酢": "大さじ1",
+  "マヨネーズ": "大さじ1",
+  "ヨーグルト": "大さじ2",
+  "レタス": "2枚",
+  "厚揚げ": "1/2枚",
+  "唐辛子": "少々",
+  "塩": "少々",
+  "小松菜": "1/3束（約70g）",
+  "小麦粉": "大さじ1",
+  "明太子": "1/2腹",
+  "油揚げ": "1/2枚",
+  "焼きそば麺": "1玉",
+  "牛乳": "100ml",
+  "牛肉": "80〜100g",
+  "玉ねぎ": "1/4個",
+  "白菜": "1〜2枚（約100g）",
+  "砂糖": "小さじ1",
+  "納豆": "1パック",
+  "肉": "80〜100g",
+  "豆腐": "150g（約1/2丁）",
+  "豚肉": "80〜100g",
+  "青のり": "小さじ1",
+  "鮭": "1切れ（約80g）",
+  "鶏ひき肉": "100g",
+  "鶏ガラスープの素": "小さじ1",
+  "鶏肉": "100〜120g"
+};
+
+
+// 1人分の材料目安を表示する
+function getOnePersonIngredients(recipe) {
+  return recipe.ingredients.map(name => {
+    const amount = onePersonAmounts[name] || "適量";
+    return `${name}：${amount}`;
+  });
+}
+
+// 1週間の献立機能
+(function setupWeeklyMealPlan() {
+  const host = document.querySelector("main") || document.body;
+  const section = document.createElement("section");
+  section.id = "weeklyMealPlan";
+  section.className = "panel";
+  section.style.margin = "20px 0";
+  section.style.padding = "16px";
+  section.style.border = "1px solid #ddd";
+  section.style.borderRadius = "12px";
+
+  const title = document.createElement("h2");
+  title.textContent = "📅 1週間の献立";
+  const note = document.createElement("p");
+  note.textContent = "登録済みのレシピから、月曜日〜日曜日の献立を作るよ。";
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = "🎲 1週間の献立を作る";
+  const list = document.createElement("ol");
+  list.id = "weeklyMealPlanList";
+
+  section.append(title, note, button, list);
+  host.appendChild(section);
+
+  const dayNames = ["月曜日", "火曜日", "水曜日", "木曜日", "金曜日", "土曜日", "日曜日"];
+
+  function showPlan(plan) {
+    list.innerHTML = "";
+    plan.forEach((recipeName, index) => {
+      const item = document.createElement("li");
+      item.style.margin = "10px 0";
+      item.textContent = `${dayNames[index]}：${recipeName}`;
+      list.appendChild(item);
+    });
+  }
+
+  let savedPlan = [];
+  try {
+    savedPlan = JSON.parse(localStorage.getItem("weeklyMealPlan") || "[]");
+  } catch (error) {
+    savedPlan = [];
+  }
+  if (savedPlan.length === 7) showPlan(savedPlan);
+
+  button.addEventListener("click", () => {
+    const shuffled = [...recipes].sort(() => Math.random() - 0.5);
+    const plan = dayNames.map((day, index) => shuffled[index % shuffled.length].name);
+    localStorage.setItem("weeklyMealPlan", JSON.stringify(plan));
+    showPlan(plan);
+  });
+})();
