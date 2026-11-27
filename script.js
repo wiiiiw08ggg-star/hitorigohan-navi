@@ -1758,8 +1758,26 @@ function getOnePersonIngredients(recipe) {
     plan.forEach((recipeName, index) => {
       const item = document.createElement("li");
       item.style.margin = "10px 0";
-      item.textContent = `${dayNames[index]}：${recipeName}`;
-      list.appendChild(item);
+      
+item.textContent = `${dayNames[index]}: ${recipeName}`;
+item.style.cursor = "pointer";
+item.style.textDecoration = "underline";
+
+item.addEventListener("click", () => {
+  const recipeCard = Array.from(recipeList.children).find(card =>
+    card.textContent.includes(recipeName)
+  );
+
+  if (recipeCard) {
+    const detailButton = recipeCard.querySelector("button");
+    if (detailButton) {
+      detailButton.click();
+    }
+  }
+});
+
+list.appendChild(item);
+
     });
   }
 
