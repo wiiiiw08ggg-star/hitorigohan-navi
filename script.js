@@ -1764,10 +1764,55 @@ item.style.cursor = "pointer";
 item.style.textDecoration = "underline";
 
 item.addEventListener("click", () => {
-  const recipeCard = Array.from(recipeList.children).find(card =>
-    card.textContent.includes(recipeName)
-  );
+  const recipe = recipes.find(r => r.name === recipeName);
 
+  if (!recipe) {
+    alert("レシピが見つからなかったよ。");
+    return;
+  }
+
+  const detail = document.getElementById("recipeDetail");
+  const content = document.getElementById("recipeDetailContent");
+  const searchSection = recipeList.closest("section");
+
+  content.innerHTML = "";
+
+  const heading = document.createElement("h2");
+  heading.textContent = recipe.name;
+  content.appendChild(heading);
+
+  const ingredientsTitle = document.createElement("h3");
+  ingredientsTitle.textContent = "1人分の材料";
+  content.appendChild(ingredientsTitle);
+
+  const ingredientsList = document.createElement("ul");
+  getOnePersonIngredients(recipe).forEach(text => {
+    const li = document.createElement("li");
+    li.textContent = text;
+    ingredientsList.appendChild(li);
+  });
+  content.appendChild(ingredientsList);
+
+  const stepsTitle = document.createElement("h3");
+  stepsTitle.textContent = "作り方";
+  content.appendChild(stepsTitle);
+
+  const stepsList = document.createElement("ol");
+  (recipe.steps || getRecipeSteps(recipe)).forEach(step => {
+    const li = document.createElement("li");
+    li.textContent = step;
+    stepsList.appendChild(li);
+  });
+  content.appendChild(stepsList);
+
+  detail.hidden = false;
+  searchSection.hidden = true;
+
+  document.getElementById("backToRecipes").onclick = () => {
+    detail.hidden = true;
+    searchSection.hidden = false;
+  };
+});
   if (recipeCard) {
     const detailButton = recipeCard.querySelector("button");
     if (detailButton) {
