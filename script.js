@@ -1751,7 +1751,6 @@ shoppingButton.textContent = "🛒 1週間分の材料を買い物リストに�
   const list = document.createElement("ol");
   list.id = "weeklyMealPlanList";
 
-  section.append(title, note, button, list);
   section.append(title, note, button, shoppingButton, list);
   host.appendChild(section);
 
