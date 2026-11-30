@@ -1766,7 +1766,9 @@ function showPlan(plan) {
     item.style.textDecoration = "underline";
 
     item.addEventListener("click", () => {
-      const recipe = recipes.find(r => r.name === recipeName);
+      const recipe = recipes.find(r =>
+  String(r.name).trim() === String(recipeName).trim()
+);
 
       if (!recipe) {
         alert("レシピが見つからなかったよ。");
