@@ -1753,78 +1753,38 @@ function getOnePersonIngredients(recipe) {
 
   const dayNames = ["月曜日", "火曜日", "水曜日", "木曜日", "金曜日", "土曜日", "日曜日"];
 
-  function showPlan(plan) {
-    list.innerHTML = "";
-    plan.forEach((recipeName, index) => {
-      const item = document.createElement("li");
-      item.style.margin = "10px 0";
-      
-item.textContent = `${dayNames[index]}: ${recipeName}`;
-item.style.cursor = "pointer";
-item.style.textDecoration = "underline";
+  
+function showPlan(plan) {
+  list.innerHTML = "";
 
-item.addEventListener("click", () => {
-  const recipe = recipes.find(r => r.name === recipeName);
+  plan.forEach((recipeName, index) => {
+    const item = document.createElement("li");
+    item.style.margin = "10px 0";
+    item.textContent = `${dayNames[index]}：${recipeName}`;
+    item.style.cursor = "pointer";
+    item.style.textDecoration = "underline";
 
-  if (!recipe) {
-    alert("レシピが見つからなかったよ。");
-    return;
-  }
+    item.addEventListener("click", () => {
+      const recipeCard = Array.from(recipeList.children).find(card =>
+        card.textContent.includes(recipeName)
+      );
 
-  const detail = document.getElementById("recipeDetail");
-  const content = document.getElementById("recipeDetailContent");
-  const searchSection = recipeList.closest("section");
+      if (!recipeCard) {
+        alert("レシピが見つからなかったよ。");
+        return;
+      }
 
-  content.innerHTML = "";
+      const detailButton = recipeCard.querySelector("button");
 
-  const heading = document.createElement("h2");
-  heading.textContent = recipe.name;
-  content.appendChild(heading);
-
-  const ingredientsTitle = document.createElement("h3");
-  ingredientsTitle.textContent = "1人分の材料";
-  content.appendChild(ingredientsTitle);
-
-  const ingredientsList = document.createElement("ul");
-  getOnePersonIngredients(recipe).forEach(text => {
-    const li = document.createElement("li");
-    li.textContent = text;
-    ingredientsList.appendChild(li);
-  });
-  content.appendChild(ingredientsList);
-
-  const stepsTitle = document.createElement("h3");
-  stepsTitle.textContent = "作り方";
-  content.appendChild(stepsTitle);
-
-  const stepsList = document.createElement("ol");
-  (recipe.steps || getRecipeSteps(recipe)).forEach(step => {
-    const li = document.createElement("li");
-    li.textContent = step;
-    stepsList.appendChild(li);
-  });
-  content.appendChild(stepsList);
-
-  detail.hidden = false;
-  searchSection.hidden = true;
-
-  document.getElementById("backToRecipes").onclick = () => {
-    detail.hidden = true;
-    searchSection.hidden = false;
-  };
-});
-  if (recipeCard) {
-    const detailButton = recipeCard.querySelector("button");
-    if (detailButton) {
-      detailButton.click();
-    }
-  }
-});
-
-list.appendChild(item);
-
+      if (detailButton) {
+        detailButton.click();
+      }
     });
-  }
+
+    list.appendChild(item);
+  });
+}
+
 
   let savedPlan = [];
   try {
