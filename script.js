@@ -1745,10 +1745,14 @@ function getOnePersonIngredients(recipe) {
   const button = document.createElement("button");
   button.type = "button";
   button.textContent = "🎲 1週間の献立を作る";
+  const shoppingButton = document.createElement("button");
+shoppingButton.type = "button";
+shoppingButton.textContent = "🛒 1週間分の材料を買い物リストに追加";
   const list = document.createElement("ol");
   list.id = "weeklyMealPlanList";
 
   section.append(title, note, button, list);
+  section.append(title, note, button, shoppingButton, list);
   host.appendChild(section);
 
   const dayNames = ["月曜日", "火曜日", "水曜日", "木曜日", "金曜日", "土曜日", "日曜日"];
