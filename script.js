@@ -1456,16 +1456,35 @@ function getRecipeSteps(recipe) {
 function showList(items, listElement, storageKey) {
   listElement.innerHTML = "";
 
+  let itemDays = {};
+  try {
+    itemDays = JSON.parse(
+      localStorage.getItem("shoppingItemDays") || "{}"
+    );
+  } catch (error) {
+    itemDays = {};
+  }
+
   items.forEach((item, index) => {
     const li = document.createElement("li");
-    li.textContent = item + " ";
+
+    const days = itemDays[item] || [];
+    li.textContent = item;
+
+    if (days.length > 0) {
+      li.textContent += "（" + days.join("・") + "）";
+    }
 
     const deleteButton = document.createElement("button");
     deleteButton.textContent = "削除";
 
     deleteButton.addEventListener("click", () => {
       items.splice(index, 1);
+      delete itemDays[item];
+
       localStorage.setItem(storageKey, JSON.stringify(items));
+      localStorage.setItem("shoppingItemDays", JSON.stringify(itemDays));
+
       showList(items, listElement, storageKey);
     });
 
