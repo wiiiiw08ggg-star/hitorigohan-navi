@@ -1838,7 +1838,42 @@ function showPlan(plan) {
     savedPlan = [];
   }
   if (savedPlan.length === 7) showPlan(savedPlan);
+shoppingButton.addEventListener("click", () => {
+  const plannedRecipes = JSON.parse(
+    localStorage.getItem("weeklyMealPlan") || "[]"
+  );
 
+  if (plannedRecipes.length !== 7) {
+    alert("先に1週間の献立を作ってね！");
+    return;
+  }
+
+  let addedCount = 0;
+
+  plannedRecipes.forEach(recipeName => {
+    const recipe = recipes.find(r =>
+      String(r.name).trim() === String(recipeName).trim()
+    );
+
+    if (recipe && Array.isArray(recipe.ingredients)) {
+      recipe.ingredients.forEach(item => {
+        if (!shoppingItems.includes(item)) {
+          shoppingItems.push(item);
+          addedCount++;
+        }
+      });
+    }
+  });
+
+  localStorage.setItem("shoppingItems", JSON.stringify(shoppingItems));
+  showList(shoppingItems, shoppingList, "shoppingItems");
+
+  if (addedCount === 0) {
+    alert("材料はすでに買い物リストに入っているよ！");
+  } else {
+    alert(addedCount + "個の材料を買い物リストに追加したよ！");
+  }
+});
   button.addEventListener("click", () => {
     const shuffled = [...recipes].sort(() => Math.random() - 0.5);
     const plan = dayNames.map((day, index) => shuffled[index % shuffled.length].name);
