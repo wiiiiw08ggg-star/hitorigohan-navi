@@ -1478,8 +1478,46 @@ function showList(items, listElement, storageKey) {
     listElement.appendChild(heading);
 
     groupItems.forEach(item => {
-      const li = document.createElement("li");
-      li.textContent = item + " ";
+     const li = document.createElement("li");
+
+if (storageKey === "shoppingItems") {
+  let checkedItems = {};
+
+  try {
+    checkedItems = JSON.parse(
+      localStorage.getItem("shoppingCheckedItems") || "{}"
+    );
+  } catch (error) {
+    checkedItems = {};
+  }
+
+  const checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
+  checkbox.checked = !!checkedItems[item];
+
+  const itemText = document.createElement("span");
+  itemText.textContent = item + " ";
+
+  if (checkbox.checked) {
+    itemText.style.textDecoration = "line-through";
+  }
+
+  checkbox.addEventListener("change", () => {
+    checkedItems[item] = checkbox.checked;
+
+    localStorage.setItem(
+      "shoppingCheckedItems",
+      JSON.stringify(checkedItems)
+    );
+
+    showList(items, listElement, storageKey);
+  });
+
+  li.appendChild(checkbox);
+  li.appendChild(itemText);
+} else {
+  li.textContent = item + " ";
+}
 
       const deleteButton = document.createElement("button");
       deleteButton.textContent = "削除";
