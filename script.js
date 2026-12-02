@@ -1866,16 +1866,32 @@ shoppingButton.addEventListener("click", () => {
     alert("先に1週間の献立を作ってね！");
     return;
   }
+let itemDays = {};
 
+try {
+  itemDays = JSON.parse(
+    localStorage.getItem("shoppingItemDays") || "{}"
+  );
+} catch (error) {
+  itemDays = {};
+}
   let addedCount = 0;
 
-  plannedRecipes.forEach(recipeName => {
+  plannedRecipes.forEach((recipeName, dayIndex) => {
+  const dayName = dayNames[dayIndex];
     const recipe = recipes.find(r =>
       String(r.name).trim() === String(recipeName).trim()
     );
 
     if (recipe && Array.isArray(recipe.ingredients)) {
       recipe.ingredients.forEach(item => {
+        if (!itemDays[item]) {
+  itemDays[item] = [];
+}
+
+if (!itemDays[item].includes(dayName)) {
+  itemDays[item].push(dayName);
+}
         if (!shoppingItems.includes(item)) {
           shoppingItems.push(item);
           addedCount++;
@@ -1885,6 +1901,7 @@ shoppingButton.addEventListener("click", () => {
   });
 
   localStorage.setItem("shoppingItems", JSON.stringify(shoppingItems));
+  localStorage.setItem("shoppingItemDays", JSON.stringify(itemDays));
   showList(shoppingItems, shoppingList, "shoppingItems");
 
   if (addedCount === 0) {
