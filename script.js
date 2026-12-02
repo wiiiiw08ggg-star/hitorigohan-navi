@@ -1465,34 +1465,62 @@ function showList(items, listElement, storageKey) {
     itemDays = {};
   }
 
-  items.forEach((item, index) => {
-    const li = document.createElement("li");
+  const weekdayOrder = [
+    "月曜日", "火曜日", "水曜日",
+    "木曜日", "金曜日", "土曜日", "日曜日"
+  ];
 
-    const days = itemDays[item] || [];
-    li.textContent = item;
+  function addGroup(title, groupItems) {
+    if (groupItems.length === 0) return;
 
-    if (days.length > 0) {
-      li.textContent += "（" + days.join("・") + "）";
-    }
+    const heading = document.createElement("li");
+    heading.textContent = "📅 " + title;
+    listElement.appendChild(heading);
 
-    const deleteButton = document.createElement("button");
-    deleteButton.textContent = "削除";
+    groupItems.forEach(item => {
+      const li = document.createElement("li");
+      li.textContent = item + " ";
 
-    deleteButton.addEventListener("click", () => {
-      items.splice(index, 1);
-      delete itemDays[item];
+      const deleteButton = document.createElement("button");
+      deleteButton.textContent = "削除";
 
-      localStorage.setItem(storageKey, JSON.stringify(items));
-      localStorage.setItem("shoppingItemDays", JSON.stringify(itemDays));
+      deleteButton.addEventListener("click", () => {
+        const index = items.indexOf(item);
+        if (index !== -1) {
+          items.splice(index, 1);
+        }
 
-      showList(items, listElement, storageKey);
+        delete itemDays[item];
+
+        localStorage.setItem(storageKey, JSON.stringify(items));
+        localStorage.setItem(
+          "shoppingItemDays",
+          JSON.stringify(itemDays)
+        );
+
+        showList(items, listElement, storageKey);
+      });
+
+      li.appendChild(deleteButton);
+      listElement.appendChild(li);
     });
+  }
 
-    li.appendChild(deleteButton);
-    listElement.appendChild(li);
+  weekdayOrder.forEach(day => {
+    const groupItems = items.filter(item =>
+      (itemDays[item] || []).includes(day)
+    );
+    addGroup(day, groupItems);
   });
-}
 
+  const unassignedItems = items.filter(item =>
+    !(itemDays[item] || []).some(day =>
+      weekdayOrder.includes(day)
+    )
+  );
+
+  addGroup("曜日未設定", unassignedItems);
+}
 // 食材を追加
 addIngredientButton.addEventListener("click", () => {
   const ingredient = ingredientInput.value.trim();
