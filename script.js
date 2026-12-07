@@ -1724,6 +1724,39 @@ card.appendChild(stepsButton);
     // これが抜けていたよ！
     recipeList.appendChild(card);
   });
+
+const cards = Array.from(recipeList.children);
+let visibleCount = 3;
+
+cards.forEach((card, index) => {
+  if (index >= 3) {
+    card.hidden = true;
+  }
+});
+
+if (cards.length > 3) {
+  const moreButton = document.createElement("button");
+  moreButton.textContent = "もっと見る";
+
+  moreButton.addEventListener("click", () => {
+    const nextCount = visibleCount + 3;
+
+    cards.forEach((card, index) => {
+      if (index < nextCount) {
+        card.hidden = false;
+      }
+    });
+
+    visibleCount = nextCount;
+
+    if (visibleCount >= cards.length) {
+      moreButton.remove();
+    }
+  });
+
+  recipeList.appendChild(moreButton);
+}
+
 });
 
 
