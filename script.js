@@ -1743,7 +1743,7 @@ if (cards.length > 3) {
 
     cards.forEach((card, index) => {
       if (index < nextCount) {
-      card.style.display = "";
+      card.hidden = false;
       }
     });
 
