@@ -1479,7 +1479,16 @@ function showList(items, listElement, storageKey) {
 
     groupItems.forEach(item => {
      const li = document.createElement("li");
-
+li.style.display = "flex";
+li.style.alignItems = "center";
+li.style.gap = "12px";
+li.style.padding = "12px";
+li.style.margin = "8px 0";
+li.style.background = "#f7f7f0";
+li.style.borderRadius = "12px";
+li.style.listStyle = "none";
+li.style.width = "100%";
+li.style.boxSizing = "border-box";
 if (storageKey === "shoppingItems") {
   let checkedItems = {};
 
