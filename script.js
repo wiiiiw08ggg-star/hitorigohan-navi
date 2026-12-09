@@ -1868,7 +1868,11 @@ shoppingButton.type = "button";
 shoppingButton.textContent = "🛒 1週間分の材料を買い物リストに追加";
   const list = document.createElement("ol");
   list.id = "weeklyMealPlanList";
-
+list.style.display = "grid";
+list.style.gridTemplateColumns = "repeat(auto-fit, minmax(130px, 1fr))";
+list.style.gap = "12px";
+list.style.padding = "0";
+list.style.listStyle = "none";
   section.append(title, note, button, shoppingButton, list);
   host.appendChild(section);
 
@@ -1881,8 +1885,22 @@ function showPlan(plan) {
 
   plan.forEach((recipeName, index) => {
     const item = document.createElement("li");
-    item.style.margin = "10px 0";
-    item.textContent = `${dayNames[index]}：${recipeName}`;
+    item.style.margin = "0";
+item.style.padding = "15px";
+item.style.background = "#f1f8f1";
+item.style.border = "1px solid #cfe3cf";
+item.style.borderRadius = "12px";
+item.style.minHeight = "70px";
+item.style.boxSizing = "border-box";
+   const dayLabel = document.createElement("div");
+dayLabel.textContent = dayNames[index];
+dayLabel.style.fontWeight = "bold";
+dayLabel.style.marginBottom = "8px";
+
+const recipeLabel = document.createElement("div");
+recipeLabel.textContent = recipeName;
+
+item.append(dayLabel, recipeLabel);
     item.style.cursor = "pointer";
     item.style.textDecoration = "underline";
 
