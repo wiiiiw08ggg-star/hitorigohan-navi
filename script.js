@@ -1502,11 +1502,17 @@ if (storageKey === "shoppingItems") {
 
   const checkbox = document.createElement("input");
   checkbox.type = "checkbox";
+  checkbox.style.width = "20px";
+checkbox.style.height = "20px";
+checkbox.style.flex = "0 0 20px";
+checkbox.style.margin = "0";
   checkbox.checked = !!checkedItems[item];
 
   const itemText = document.createElement("span");
   itemText.textContent = item + " ";
-
+itemText.style.flex = "1";
+itemText.style.minWidth = "0";
+itemText.style.whiteSpace = "normal";
   if (checkbox.checked) {
     itemText.style.textDecoration = "line-through";
   }
@@ -1530,7 +1536,9 @@ if (storageKey === "shoppingItems") {
 
       const deleteButton = document.createElement("button");
       deleteButton.textContent = "削除";
-
+deleteButton.style.flexShrink = "0";
+deleteButton.style.whiteSpace = "nowrap";
+deleteButton.style.minWidth = "70px";
       deleteButton.addEventListener("click", () => {
         const index = items.indexOf(item);
         if (index !== -1) {
