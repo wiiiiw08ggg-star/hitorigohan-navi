@@ -101,3 +101,43 @@ footer {
   text-align: center;
   color: #8a7a67;
 }
+/* 食材登録と買い物リストを画面右側に固定 */
+body {
+  padding-right: 320px;
+}
+
+#ingredientPanel,
+#shoppingPanel {
+  position: fixed;
+  right: 15px;
+  width: 290px;
+  max-height: 43vh;
+  overflow-y: auto;
+  z-index: 1000;
+  margin: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+#ingredientPanel {
+  top: 15px;
+}
+
+#shoppingPanel {
+  top: 50vh;
+}
+
+/* 画面が狭い場合は通常表示に戻す */
+@media (max-width: 900px) {
+  body {
+    padding-right: 0;
+  }
+
+  #ingredientPanel,
+  #shoppingPanel {
+    position: static;
+    width: auto;
+    max-height: none;
+    overflow: visible;
+    margin: 15px 0;
+  }
+}
