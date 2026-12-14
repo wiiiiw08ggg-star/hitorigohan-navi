@@ -2051,3 +2051,6 @@ if (!itemDays[item].includes(dayName)) {
     showPlan(plan);
   });
 })();
+// ページを開いたときに保存済みのリストを表示
+showList(ingredients, ingredientList, "ingredients");
+showList(shoppingItems, shoppingList, "shoppingItems");
