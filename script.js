@@ -1723,7 +1723,12 @@ nutritionTitle.textContent = "栄養情報（1人分）";
 content.appendChild(nutritionTitle);
 
 const nutritionInfo = document.createElement("ul");
-
+nutritionInfo.style.display = "grid";
+nutritionInfo.style.gridTemplateColumns = "repeat(2, minmax(0, 1fr))";
+nutritionInfo.style.gap = "10px";
+nutritionInfo.style.padding = "0";
+nutritionInfo.style.listStyle = "none";
+nutritionInfo.style.margin = "10px 0";
 const nutrition = recipe.nutrition || {};
 
 [
@@ -1734,8 +1739,17 @@ const nutrition = recipe.nutrition || {};
 ].forEach(([name, value, unit]) => {
   const item = document.createElement("li");
   item.textContent = name + "：" +
-    (value !== undefined ? value + unit : "未登録");
-  nutritionInfo.appendChild(item);
+  (value !== undefined ? value + unit : "未登録");
+
+item.style.background = "#f1f8f1";
+item.style.border = "1px solid #cfe3cf";
+item.style.borderRadius = "12px";
+item.style.padding = "12px 8px";
+item.style.textAlign = "center";
+item.style.listStyle = "none";
+item.style.boxSizing = "border-box";
+
+nutritionInfo.appendChild(item);
 });
 
 content.appendChild(nutritionInfo);
