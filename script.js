@@ -22,6 +22,12 @@ const recipes = [
     price: 200,
     time: 10,
     description: "卵とごはんで作れる簡単メニュー！",
+    nutrition: {
+  calories: 360,
+  protein: 11,
+  fat: 6,
+  carbohydrates: 67
+},
 steps: [
     "卵をボウルに入れて溶く。",
     "フライパンで卵を炒める。",
@@ -1712,7 +1718,27 @@ stepsButton.addEventListener("click", () => {
         ingredientsList.appendChild(item);
     });
     content.appendChild(ingredientsList);
+const nutritionTitle = document.createElement("h3");
+nutritionTitle.textContent = "栄養情報（1人分）";
+content.appendChild(nutritionTitle);
 
+const nutritionInfo = document.createElement("ul");
+
+const nutrition = recipe.nutrition || {};
+
+[
+  ["カロリー", nutrition.calories, "kcal"],
+  ["たんぱく質", nutrition.protein, "g"],
+  ["脂質", nutrition.fat, "g"],
+  ["炭水化物", nutrition.carbohydrates, "g"]
+].forEach(([name, value, unit]) => {
+  const item = document.createElement("li");
+  item.textContent = name + "：" +
+    (value !== undefined ? value + unit : "未登録");
+  nutritionInfo.appendChild(item);
+});
+
+content.appendChild(nutritionInfo);
     const stepsTitle = document.createElement("h3");
     stepsTitle.textContent = "作り方";
     content.appendChild(stepsTitle);
