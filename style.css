@@ -141,3 +141,16 @@ body {
     margin: 15px 0;
   }
 }
+/* 買い物リストの材料部分だけスクロール */
+@media (min-width: 901px) {
+  #shoppingPanel {
+    max-height: none;
+    overflow: visible;
+  }
+
+  #shoppingPanel ul {
+    max-height: 30vh;
+    overflow-y: auto;
+    padding-right: 8px;
+  }
+}
