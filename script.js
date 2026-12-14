@@ -2087,4 +2087,4 @@ if (!itemDays[item].includes(dayName)) {
   showList(ingredients, ingredientList, "ingredients");
   showList(shoppingItems, shoppingList, "shoppingItems");
 })();
-})();
+
