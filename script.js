@@ -2050,7 +2050,15 @@ if (!itemDays[item].includes(dayName)) {
     localStorage.setItem("weeklyMealPlan", JSON.stringify(plan));
     showPlan(plan);
   });
+    button.addEventListener("click", () => {
+    const shuffled = [...recipes].sort(() => Math.random() - 0.5);
+    const plan = dayNames.map((day, index) => shuffled[index % shuffled.length].recipe);
+    localStorage.setItem("weeklyMealPlan", JSON.stringify(plan));
+    showPlan(plan);
+  });
+
+  // ページを開いたときに保存済みのリストを表示
+  showList(ingredients, ingredientList, "ingredients");
+  showList(shoppingItems, shoppingList, "shoppingItems");
 })();
-// ページを開いたときに保存済みのリストを表示
-showList(ingredients, ingredientList, "ingredients");
-showList(shoppingItems, shoppingList, "shoppingItems");
+})();
