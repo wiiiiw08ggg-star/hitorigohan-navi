@@ -61,6 +61,12 @@ steps: [
     price: 400,
     time: 20,
     description: "鶏肉と卵のやさしい味わい！",
+    nutrition: {
+  calories: 620,
+  protein: 28,
+  fat: 18,
+  carbohydrates: 78
+},
 steps: [
     "鶏肉と玉ねぎを食べやすい大きさに切る。",
     "フライパンに水と調味料を入れて温める。",
@@ -74,6 +80,12 @@ steps: [
     price: 500,
     time: 15,
     description: "甘辛い味付けでごはんが進む！",
+    nutrition: {
+  calories: 650,
+  protein: 22,
+  fat: 22,
+  carbohydrates: 85
+},
 steps: [
     "玉ねぎを薄切りにする。",
     "牛肉を食べやすい大きさにする。",
@@ -88,6 +100,12 @@ steps: [
     price: 450,
     time: 15,
     description: "豚肉を甘辛く焼いた丼！",
+    nutrition: {
+  calories: 630,
+  protein: 21,
+  fat: 23,
+  carbohydrates: 82
+},
 steps: [
     "玉ねぎを薄切りにする。",
     "豚肉を食べやすい大きさに切る。",
@@ -102,6 +120,12 @@ steps: [
     price: 350,
     time: 15,
     description: "甘辛いそぼろをごはんにのせた丼！",
+    nutrition: {
+  calories: 580,
+  protein: 24,
+  fat: 16,
+  carbohydrates: 78
+},
 steps: [
     "フライパンにひき肉を入れて炒める。",
     "ひき肉の色が変わるまで、しっかり火を通す。",
@@ -116,6 +140,12 @@ steps: [
     price: 250,
     time: 5,
     description: "混ぜるだけのお手軽丼！",
+    nutrition: {
+  calories: 590,
+  protein: 19,
+  fat: 17,
+  carbohydrates: 83
+},
 steps: [
     "ツナ缶の油や水分を切る。",
     "ツナとマヨネーズを器に入れて混ぜる。",
@@ -130,6 +160,12 @@ steps: [
     price: 150,
     time: 5,
     description: "忙しい日にもぴったり！",
+    nutrition: {
+  calories: 390,
+  protein: 14,
+  fat: 6,
+  carbohydrates: 69
+},
 steps: [
     "納豆をパックから器に出す。",
     "付属のたれを入れてよく混ぜる。",
@@ -145,6 +181,12 @@ steps: [
     price: 400,
     time: 20,
    description: "香ばしい鶏肉の丼！",
+    nutrition: {
+  calories: 560,
+  protein: 23,
+  fat: 14,
+  carbohydrates: 75
+},
 steps: [
     "鶏肉を食べやすい大きさに切る。",
     "ねぎを食べやすい長さに切る。",
@@ -160,6 +202,12 @@ steps: [
     price: 350,
     time: 15,
     description: "ピリ辛の麻婆豆腐をごはんに！",
+    nutrition: {
+  calories: 590,
+  protein: 22,
+  fat: 18,
+  carbohydrates: 78
+},
 steps: [
     "豆腐を食べやすい大きさに切る。",
     "ねぎを細かく刻む。",
@@ -174,6 +222,12 @@ steps: [
     price: 450,
     time: 30,
     description: "みんな大好き定番カレー！",
+    nutrition: {
+  calories: 750,
+  protein: 20,
+  fat: 25,
+  carbohydrates: 105
+},
 steps: [
     "じゃがいも、にんじん、玉ねぎを食べやすい大きさに切る。",
     "肉を食べやすい大きさに切る。",
@@ -189,6 +243,12 @@ steps: [
     price: 400,
     time: 20,
     description: "具材を炒めて作るカレー！",
+    nutrition: {
+  calories: 620,
+  protein: 22,
+  fat: 17,
+  carbohydrates: 85
+},
 steps: [
     "玉ねぎとにんじんを細かく刻む。",
     "フライパンでひき肉を炒める。",
@@ -203,6 +263,12 @@ steps: [
     price: 200,
     time: 10,
     description: "にんにくの香りが食欲をそそる！",
+    nutrition: {
+  calories: 390,
+  protein: 5,
+  fat: 10,
+  carbohydrates: 68
+},
 steps: [
     "にんにくを薄切りにする。",
     "ねぎを細かく刻む。",
@@ -217,6 +283,12 @@ steps: [
     price: 350,
     time: 15,
     description: "ケチャップ味の簡単ごはん！",
+    nutrition: {
+  calories: 480,
+  protein: 17,
+  fat: 8,
+  carbohydrates: 83
+},
 steps: [
     "鶏肉と玉ねぎを小さく切る。",
     "フライパンで鶏肉を炒め、中心までしっかり火を通す。",
@@ -231,6 +303,12 @@ steps: [
     price: 250,
     time: 10,
     description: "ピリ辛で食べごたえのある炒飯！",
+    nutrition: {
+  calories: 430,
+  protein: 12,
+  fat: 10,
+  carbohydrates: 72
+},
 steps: [
     "キムチを食べやすい大きさに切る。",
     "卵を器に割り入れて溶く。",
@@ -245,6 +323,12 @@ steps: [
     price: 300,
     time: 5,
     description: "鮭フレークで手軽に作れる丼！",
+    nutrition: {
+  calories: 470,
+  protein: 18,
+  fat: 9,
+  carbohydrates: 75
+},
 steps: [
     "ごはんを丼に盛る。",
     "鮭フレークを用意する。",
@@ -259,6 +343,12 @@ steps: [
     price: 450,
     time: 20,
     description: "甘辛い照り焼きチキンの丼！",
+    nutrition: {
+  calories: 620,
+  protein: 27,
+  fat: 16,
+  carbohydrates: 82
+},
 steps: [
     "鶏肉を食べやすい大きさに切る。",
     "キャベツを千切りにする。",
@@ -273,6 +363,12 @@ steps: [
     price: 400,
     time: 15,
     description: "豚肉とキムチの相性ばっちり！",
+    nutrition: {
+  calories: 650,
+  protein: 25,
+  fat: 22,
+  carbohydrates: 80
+},
 steps: [
     "豚肉とキムチを食べやすい大きさにする。",
     "フライパンで豚肉を炒める。",
@@ -287,6 +383,12 @@ steps: [
     price: 100,
     time: 5,
     description: "シンプルで手軽なごはん！",
+    nutrition: {
+  calories: 350,
+  protein: 11,
+  fat: 7,
+  carbohydrates: 62
+},
 steps: [
     "ごはんを茶碗に盛る。",
     "卵を別の小さな器に割り入れる。",
@@ -301,6 +403,12 @@ steps: [
     price: 300,
     time: 20,
     description: "野菜たっぷりのあんかけ丼！",
+    nutrition: {
+  calories: 480,
+  protein: 12,
+  fat: 10,
+  carbohydrates: 82
+},
 steps: [
     "にんじんとキャベツを食べやすい大きさに切る。",
     "玉ねぎを薄切りにする。",
@@ -316,6 +424,12 @@ steps: [
     price: 350,
     time: 15,
     description: "ケチャップ味の定番パスタ！",
+    nutrition: {
+  calories: 580,
+  protein: 18,
+  fat: 18,
+  carbohydrates: 82
+},
 steps: [
     "玉ねぎとピーマンを薄切りにする。",
     "ウインナーを食べやすい大きさに切る。",
@@ -330,6 +444,12 @@ steps: [
     price: 400,
     time: 20,
     description: "クリーミーで人気のパスタ！",
+    nutrition: {
+  calories: 650,
+  protein: 23,
+  fat: 28,
+  carbohydrates: 75
+},
 steps: [
     "ベーコンを食べやすい大きさに切る。",
     "卵と粉チーズをボウルで混ぜる。",
@@ -344,6 +464,12 @@ steps: [
     price: 400,
     time: 25,
     description: "お肉たっぷりの定番パスタ！",
+    nutrition: {
+  calories: 620,
+  protein: 23,
+  fat: 18,
+  carbohydrates: 85
+},
 steps: [
     "玉ねぎをみじん切りにする。",
     "鍋に湯を沸かし、パスタを袋の表示時間どおりにゆでる。",
@@ -359,6 +485,12 @@ steps: [
     price: 350,
     time: 15,
     description: "きのことしょうゆの和風パスタ！",
+    nutrition: {
+  calories: 560,
+  protein: 19,
+  fat: 16,
+  carbohydrates: 78
+},
 steps: [
     "きのこを食べやすい大きさに分ける。",
     "パスタを袋の表示時間どおりにゆでる。",
@@ -373,6 +505,12 @@ steps: [
     price: 300,
     time: 15,
     description: "ツナで手軽に作れるパスタ！",
+    nutrition: {
+  calories: 550,
+  protein: 22,
+  fat: 10,
+  carbohydrates: 85
+},
 steps: [
     "玉ねぎを薄切りにする。",
     "パスタを袋の表示時間どおりにゆでる。",
@@ -387,6 +525,12 @@ steps: [
     price: 250,
     time: 15,
     description: "にんにくの香りが楽しめるパスタ！",
+    nutrition: {
+  calories: 520,
+  protein: 13,
+  fat: 18,
+  carbohydrates: 76
+},
 steps: [
     "にんにくを薄切りにする。",
     "パスタを袋の表示時間どおりにゆでる。",
@@ -401,6 +545,12 @@ steps: [
     price: 400,
     time: 15,
     description: "明太子とバターの人気パスタ！",
+    nutrition: {
+  calories: 520,
+  protein: 20,
+  fat: 12,
+  carbohydrates: 80
+},
 steps: [
     "明太子の薄皮を取り、中身を器に入れる。",
     "バターと明太子を混ぜる。",
@@ -415,6 +565,12 @@ steps: [
     price: 350,
     time: 20,
     description: "トマトの酸味がおいしいパスタ！",
+    nutrition: {
+  calories: 540,
+  protein: 17,
+  fat: 12,
+  carbohydrates: 88
+},
 steps: [
     "玉ねぎとにんにくを細かく切る。",
     "パスタを袋の表示時間どおりにゆでる。",
@@ -429,6 +585,12 @@ steps: [
     price: 300,
     time: 15,
     description: "ソース味の定番焼きそば！",
+    nutrition: {
+  calories: 550,
+  protein: 18,
+  fat: 18,
+  carbohydrates: 75
+},
 steps: [
     "キャベツとにんじんを食べやすい大きさに切る。",
     "豚肉を食べやすい大きさに切る。",
@@ -443,6 +605,12 @@ steps: [
     price: 300,
     time: 15,
     description: "さっぱりした塩味の焼きそば！",
+    nutrition: {
+  calories: 500,
+  protein: 17,
+  fat: 15,
+  carbohydrates: 75
+},
 steps: [
     "キャベツとにんじんを食べやすい大きさに切る。",
     "豚肉を食べやすい大きさに切る。",
@@ -457,6 +625,12 @@ steps: [
     price: 300,
     time: 15,
     description: "ソース味で食べやすいうどん！",
+    nutrition: {
+  calories: 520,
+  protein: 16,
+  fat: 17,
+  carbohydrates: 75
+},
 steps: [
     "キャベツと玉ねぎを食べやすい大きさに切る。",
     "豚肉を食べやすい大きさに切る。",
@@ -471,6 +645,12 @@ steps: [
     price: 200,
     time: 10,
     description: "卵としょうゆをからめて食べる、簡単なうどん！",
+    nutrition: {
+  calories: 420,
+  protein: 15,
+  fat: 9,
+  carbohydrates: 70
+},
     steps: [
     "ねぎを細かく刻む。",
     "鍋にお湯を沸かし、うどんを袋の表示どおりに温める。",
@@ -485,6 +665,12 @@ steps: [
     price: 400,
     time: 20,
     description: "甘辛いお肉をのせたうどん！",
+    nutrition: {
+  calories: 550,
+  protein: 22,
+  fat: 18,
+  carbohydrates: 72
+},
 steps: [
     "牛肉と玉ねぎを食べやすい大きさに切る。",
     "鍋に水、しょうゆ、砂糖、みりんを入れて温める。",
@@ -499,6 +685,12 @@ steps: [
     price: 250,
     time: 15,
     description: "甘く煮た油揚げのうどん！",
+    nutrition: {
+  calories: 430,
+  protein: 14,
+  fat: 10,
+  carbohydrates: 70
+},
 steps: [
     "油揚げを食べやすい大きさに切る。",
     "鍋に水、しょうゆ、砂糖、みりんを入れて温める。",
@@ -513,6 +705,12 @@ steps: [
     price: 350,
     time: 15,
     description: "カレー味のあたたかいうどん！",
+    nutrition: {
+  calories: 580,
+  protein: 18,
+  fat: 20,
+  carbohydrates: 78
+},
 steps: [
     "玉ねぎを薄切りにする。",
     "鍋に水とめんつゆを入れて温める。",
@@ -527,6 +725,12 @@ steps: [
     price: 200,
     time: 10,
     description: "暑い日にもぴったりのそうめん！",
+    nutrition: {
+  calories: 350,
+  protein: 10,
+  fat: 2,
+  carbohydrates: 72
+},
 steps: [
     "鍋にたっぷりのお湯を沸かす。",
     "そうめんを袋の表示時間どおりにゆでる。",
@@ -541,6 +745,12 @@ steps: [
     price: 250,
     time: 15,
     description: "身近な材料で作るラーメン風うどん！",
+    nutrition: {
+  calories: 480,
+  protein: 16,
+  fat: 14,
+  carbohydrates: 70
+},
 steps: [
     "うどんを袋の表示どおりに温める。",
     "鍋に水と鶏ガラスープの素を入れて温める。",
@@ -555,6 +765,12 @@ steps: [
     price: 400,
     time: 20,
     description: "牛乳で作るまろやかなパスタ！",
+    nutrition: {
+  calories: 650,
+  protein: 20,
+  fat: 25,
+  carbohydrates: 82
+},
 steps: [
     "ベーコンを食べやすい大きさに切る。",
     "パスタを袋の表示時間どおりにゆでる。",
@@ -569,6 +785,12 @@ steps: [
     price: 350,
     time: 15,
     description: "キャベツたっぷりのパスタ！",
+    nutrition: {
+  calories: 570,
+  protein: 19,
+  fat: 18,
+  carbohydrates: 80
+},
 steps: [
     "キャベツを食べやすい大きさに切る。",
     "ベーコンを食べやすい大きさに切る。",
@@ -583,6 +805,12 @@ steps: [
     price: 250,
     time: 15,
     description: "卵でふんわり仕上げる温かいそば！",
+    nutrition: {
+  calories: 430,
+  protein: 19,
+  fat: 9,
+  carbohydrates: 68
+},
 steps: [
     "ねぎを食べやすい大きさに切る。",
     "鍋に水とめんつゆを入れて温める。",
