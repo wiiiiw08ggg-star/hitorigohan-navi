@@ -41,6 +41,12 @@ steps: [
     price: 400,
     time: 25,
     description: "ふわふわ卵の定番メニュー！",
+    nutrition: {
+  calories: 460,
+  protein: 12,
+  fat: 11,
+  carbohydrates: 73
+},
 steps: [
     "玉ねぎを細かく切る。",
     "フライパンで玉ねぎを炒める。",
