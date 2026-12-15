@@ -825,6 +825,12 @@ steps: [
     price: 400,
     time: 15,
     description: "しょうがの香りが食欲をそそる！",
+    nutrition: {
+  calories: 450,
+  protein: 25,
+  fat: 25,
+  carbohydrates: 25
+},
 steps: [
     "玉ねぎを薄切りにする。",
     "豚肉を食べやすい大きさにする。",
@@ -839,6 +845,12 @@ steps: [
     price: 400,
     time: 20,
     description: "甘辛いたれがおいしい鶏料理！",
+    nutrition: {
+  calories: 420,
+  protein: 28,
+  fat: 18,
+  carbohydrates: 30
+},
 steps: [
     "鶏肉の水分をキッチンペーパーでふき取る。",
     "鶏肉を食べやすい大きさに切る。",
@@ -853,6 +865,12 @@ steps: [
     price: 450,
     time: 30,
     description: "ふっくらジューシーな定番おかず！",
+    nutrition: {
+  calories: 480,
+  protein: 27,
+  fat: 30,
+  carbohydrates: 22
+},
 steps: [
     "玉ねぎをみじん切りにする。",
     "ひき肉、玉ねぎ、卵、パン粉をボウルに入れる。",
@@ -867,6 +885,12 @@ steps: [
     price: 350,
     time: 15,
     description: "野菜もお肉も食べられる一品！",
+    nutrition: {
+  calories: 380,
+  protein: 22,
+  fat: 22,
+  carbohydrates: 20
+},
 steps: [
     "豚肉を食べやすい大きさに切る。",
     "キャベツとにんじんを切る。",
@@ -881,6 +905,12 @@ steps: [
     price: 300,
     time: 15,
     description: "ごはんにもよく合う甘辛そぼろ！",
+    nutrition: {
+  calories: 280,
+  protein: 22,
+  fat: 15,
+  carbohydrates: 12
+},
 steps: [
     "しょうゆと砂糖を混ぜておく。",
     "フライパンに鶏ひき肉を入れる。",
@@ -895,6 +925,12 @@ steps: [
     price: 400,
     time: 15,
     description: "ピリ辛でごはんが進む！",
+    nutrition: {
+  calories: 380,
+  protein: 22,
+  fat: 25,
+  carbohydrates: 12
+},
 steps: [
     "豚肉と玉ねぎを食べやすい大きさに切る。",
     "フライパンで豚肉を炒める。",
@@ -910,6 +946,12 @@ steps: [
     price: 450,
     time: 25,
     description: "サクサク衣のチキンカツ！",
+    nutrition: {
+  calories: 520,
+  protein: 30,
+  fat: 30,
+  carbohydrates: 32
+},
 steps: [
     "鶏肉を食べやすい大きさに切る。",
     "鶏肉に小麦粉を薄くまぶす。",
@@ -924,6 +966,12 @@ steps: [
     price: 350,
     time: 20,
     description: "シンプルな味付けでおいしい！",
+    nutrition: {
+  calories: 300,
+  protein: 28,
+  fat: 20,
+  carbohydrates: 2
+},
 steps: [
     "鶏肉を食べやすい大きさに切る。",
     "鶏肉の表面に塩とこしょうをふる。",
@@ -938,6 +986,12 @@ steps: [
     price: 400,
     time: 15,
     description: "味噌のコクがおいしい炒め物！",
+    nutrition: {
+  calories: 420,
+  protein: 23,
+  fat: 25,
+  carbohydrates: 20
+},
 steps: [
     "豚肉を食べやすい大きさに切る。",
     "キャベツを食べやすい大きさに切る。",
@@ -952,6 +1006,12 @@ steps: [
     price: 400,
     time: 30,
     description: "じゃがいもとお肉を甘辛く煮込んだ、定番の家庭料理。",
+    nutrition: {
+  calories: 350,
+  protein: 18,
+  fat: 15,
+  carbohydrates: 35
+},
 steps: [
     "じゃがいも、にんじん、玉ねぎを食べやすい大きさに切る。",
     "鍋に油を少し入れ、牛肉または豚肉を炒める。",
@@ -965,6 +1025,12 @@ steps: [
     price: 350,
     time: 15,
     description: "甘辛いそぼろをごはんにのせた、手軽などんぶり。",
+    nutrition: {
+  calories: 550,
+  protein: 25,
+  fat: 15,
+  carbohydrates: 75
+},
 steps: [
     "鶏ひき肉としょうゆ、砂糖、みりんを用意する。",
     "フライパンに鶏ひき肉を入れてほぐしながら炒める。",
@@ -979,6 +1045,12 @@ steps: [
     price: 350,
     time: 15,
     description: "ポン酢でさっぱり味付けした豚肉のおかず。",
+    nutrition: {
+  calories: 350,
+  protein: 23,
+  fat: 20,
+  carbohydrates: 10
+},
 steps: [
     "豚肉と玉ねぎを食べやすい大きさに切る。",
     "フライパンに油を少し入れ、玉ねぎを炒める。",
@@ -992,6 +1064,12 @@ steps: [
     price: 450,
     time: 30,
     description: "トマトのうまみたっぷりの鶏肉料理。",
+    nutrition: {
+  calories: 350,
+  protein: 28,
+  fat: 16,
+  carbohydrates: 20
+},
 steps: [
     "鶏肉と玉ねぎ、トマトを食べやすい大きさに切る。",
     "フライパンに油を少し入れ、鶏肉を炒める。",
@@ -1006,6 +1084,12 @@ steps: [
     price: 400,
     time: 25,
     description: "ケチャップ味の食べやすいミートボール。",
+    nutrition: {
+  calories: 380,
+  protein: 22,
+  fat: 23,
+  carbohydrates: 20
+},
 steps: [
     "ひき肉、卵、パン粉をボウルに入れてよく混ぜる。",
     "食べやすい大きさに丸める。",
@@ -1019,6 +1103,12 @@ steps: [
     price: 350,
     time: 20,
     description: "マヨネーズでコクのある味わいに仕上げた鶏肉料理。",
+    nutrition: {
+  calories: 430,
+  protein: 28,
+  fat: 30,
+  carbohydrates: 8
+},
 steps: [
     "鶏肉を食べやすい大きさに切る。",
     "鶏肉にマヨネーズとこしょうをからめる。",
@@ -1033,6 +1123,12 @@ steps: [
     price: 350,
     time: 15,
     description: "豚肉とピーマンをしょうゆで味付けした手軽な炒め物。",
+    nutrition: {
+  calories: 330,
+  protein: 27,
+  fat: 18,
+  carbohydrates: 12
+},
 steps: [
     "豚肉とピーマンを食べやすい大きさに切る。",
     "フライパンに油を少し入れ、豚肉を炒める。",
@@ -1046,6 +1142,12 @@ steps: [
     price: 400,
     time: 25,
     description: "カレー風味のスパイシーな鶏肉料理。",
+    nutrition: {
+  calories: 320,
+  protein: 29,
+  fat: 17,
+  carbohydrates: 10
+},
 steps: [
     "鶏肉を食べやすい大きさに切る。",
     "ヨーグルトとカレー粉を混ぜ、鶏肉にからめる。",
@@ -1059,6 +1161,12 @@ steps: [
     price: 350,
     time: 20,
     description: "白菜の甘みを楽しめる、さっぱりした蒸し料理。",
+    nutrition: {
+  calories: 320,
+  protein: 22,
+  fat: 18,
+  carbohydrates: 12
+},
 steps: [
     "豚肉と白菜を食べやすい大きさに切る。",
     "鍋に白菜と豚肉を交互に重ねて入れる。",
@@ -1072,6 +1180,12 @@ steps: [
     price: 400,
     time: 25,
     description: "ふんわりした鶏つくね。",
+    nutrition: {
+  calories: 350,
+  protein: 25,
+  fat: 20,
+  carbohydrates: 15
+},
 steps: [
     "鶏ひき肉、卵、刻んだねぎ、しょうゆをボウルに入れる。",
     "材料をよく混ぜて、食べやすい大きさに丸める。",
@@ -1085,6 +1199,12 @@ steps: [
     price: 350,
     time: 15,
     description: "甘酸っぱい味付けで食べやすい！",
+    nutrition: {
+  calories: 380,
+  protein: 22,
+  fat: 20,
+  carbohydrates: 25
+},
 steps: [
     "玉ねぎを薄切りにする。",
     "豚肉を食べやすい大きさに切る。",
